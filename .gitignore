@@ -1,0 +1,25 @@
+# Binaries
+srig
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test
+*.test
+*.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+Thumbs.db
+docs/
+
+.*
+!.gitignore
+!.github/
+!.goreleaser.yml
